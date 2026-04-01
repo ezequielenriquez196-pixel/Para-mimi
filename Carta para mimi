@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Mimi 💖</title>
+<style>
+body {
+    background: linear-gradient(#ffc0cb, #ff9eb5);
+    font-family: 'Arial', sans-serif;
+    color: #5a2a2a;
+    text-align: center;
+    padding: 30px;
+}
+.carta {
+    background: rgba(255,255,255,0.8);
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+h1 {
+    color: #d63384;
+}
+.final {
+    font-size: 28px;
+    margin-top: 20px;
+    color: #b30059;
+    font-weight: bold;
+}
+</style>
+</head><body>
+<div class="carta">
+<h1>Mimi, mi amolcito hermoso:</h1><p>No sé bien por dónde empezar, porque cuando pienso en vos se me vienen un montón de cosas lindas a la cabeza. Desde que apareciste en mi vida, todo se siente distinto, más lindo, más especial… como si cada momento tuviera un brillo diferente solo por saber que estás ahí.</p><p>Me encanta hablar con vos, escucharte, compartir momentos aunque sean simples. Tenés algo que no sé explicar, pero que me hace sonreír sin darme cuenta. Sos esa persona que poco a poco se volvió muy importante para mí, mi amol, alguien que me hace sentir cosas que antes no sentía.</p><p>A veces me pongo a pensar en todo lo que vivimos, en cada charla, cada mirada, cada risa… y me doy cuenta de lo mucho que me importás. No es algo pasajero, es algo de verdad, algo que crece cada día un poquito más. Ti amo, Mimi, y lo digo con todo lo que siento, con el corazón.</p><p>Sos dulce, sos única, sos especial… sos vos, y eso ya te hace perfecta para mí. Me encanta cómo sos, cómo hablás, cómo te reís… todo de vos me gusta.</p><p>No quiero quedarme con esto guardado, quería decírtelo de una forma linda, para que sepas lo importante que sos para mí, mi amolcito.</p><p>Y por eso hoy te quiero preguntar algo que me sale del corazón…</p><p class="final">¿Si querés ser mi novia?</p>
+</div>
+</body>
+</html>
